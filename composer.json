@@ -1,0 +1,21 @@
+{
+	"name": "dmichi/dmichi-aos",
+	"description": "Adds Animate On Scroll (AOS) support to Gutenberg blocks, allowing easy scroll-based animations without coding.",
+	"type": "project",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "D'Michi"
+		}
+	],
+	"require-dev": {
+		"squizlabs/php_codesniffer": "3.13",
+		"wp-coding-standards/wpcs": "^3.2",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.2"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}

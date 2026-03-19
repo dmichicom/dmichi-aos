@@ -1,0 +1,42 @@
+{
+	"name": "dmichi-aos",
+	"version": "1.0.0",
+	"description": "Adds Animate On Scroll (AOS) support to Gutenberg blocks, allowing easy scroll-based animations in WordPress without coding.",
+	"author": "D'Michi",
+	"license": "GPL-2.0-or-later",
+	"keywords": [],
+	"homepage": "https://github.com/dmichicom/dmichi-aos",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/dmichicom/dmichi-aos.git"
+	},
+	"bugs": {
+		"url": "https://github.com/dmichicom/dmichi-aos/issues"
+	},
+	"files": [
+		"build",
+		"assets",
+		"languages",
+		"dmichi-aos.php",
+		"readme.txt"
+	],
+	"main": "index.js",
+	"devDependencies": {
+		"@wordpress/scripts": "^31.5.0"
+	},
+	"scripts": {
+		"build": "wp-scripts build",
+		"check-engines": "wp-scripts check-engines",
+		"check-licenses": "wp-scripts check-licenses",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"lint:md:docs": "wp-scripts lint-md-docs",
+		"lint:pkg-json": "wp-scripts lint-pkg-json",
+		"packages-update": "wp-scripts packages-update",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"start": "wp-scripts start",
+		"test:e2e": "wp-scripts test-e2e",
+		"test:unit": "wp-scripts test-unit-js"
+	}
+}

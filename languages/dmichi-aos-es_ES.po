@@ -1,0 +1,39 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: D'Michi AOS 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dmichi-aos\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-18T03:26:06+00:00\n"
+"PO-Revision-Date: 2026-03-17 22:32-0500\n"
+"Language: es_ES\n"
+"X-Generator: Poedit 3.8\n"
+"X-Domain: dmichi-aos\n"
+
+#. Plugin Name of the plugin
+#: dmichi-aos.php
+msgid "D'Michi AOS"
+msgstr "D'Michi AOS"
+
+#. Plugin URI of the plugin
+#: dmichi-aos.php
+msgid "https://github.com/dmichicom/dmichi-aos"
+msgstr "https://github.com/dmichicom/dmichi-aos"
+
+#. Description of the plugin
+#: dmichi-aos.php
+msgid "Adds Animate On Scroll (AOS) support to Gutenberg blocks, allowing easy scroll-based animations in WordPress without coding."
+msgstr "Incorpora soporte para Animate On Scroll (AOS) en bloques de Gutenberg, facilitando las animaciones basadas en el scroll en WordPress sin escribir código."
+
+#. Author of the plugin
+#: dmichi-aos.php
+msgid "D'Michi"
+msgstr "D'Michi"
+
+#. Author URI of the plugin
+#: dmichi-aos.php
+msgid "https://www.dmichi.com/"
+msgstr "https://www.dmichi.com/"
